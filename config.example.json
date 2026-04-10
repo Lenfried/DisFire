@@ -1,0 +1,9 @@
+{
+  "discord_bot_token": "YOUR_DISCORD_BOT_TOKEN",
+  "discord_channel_id": "123456789012345678",
+  "keyphrases": [""],
+  "match_mode": "any",
+  "poll_interval_seconds": 2,
+  "firefox_app_names": ["Mozilla Firefox", "Firefox"],
+  "mention": ""
+}
