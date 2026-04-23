@@ -1,6 +1,6 @@
 # Firefox Notification -> Discord Bot
 
-Watches **Windows notifications** from Firefox and sends a Discord message when notification text contains user-defined keyphrases.
+Watches **Windows notifications** from Firefox and sends a Discord message when notification text contains user-defined keyphrases. Work in progress.
 
 ## How it works
 
